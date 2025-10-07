@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+:root{
+    --primary-color:#26667F;
+    --secondary-color:#0a1e1d;
+    --default-color:#1e5848;
+    --natural-color:#ddd2d2;
+}
+
+body{
+    background: #212121;
+    color: white;
+
+}
+
